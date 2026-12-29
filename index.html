@@ -77,11 +77,13 @@
       <li><a href="/wizchess/">
         <img src="icons/wizchess.svg" width="64" height="64" alt="">
         <span class="name">WizChess</span>
+        <span class="ver" data-game="wizchess"></span>
         <span class="about">Chess with cards you earn by capturing. Solo or two players.</span>
       </a></li>
       <li><a href="/wingit/">
         <img src="icons/wingit.svg" width="64" height="64" alt="">
         <span class="name">Wingit</span>
+        <span class="ver" data-game="wingit"></span>
         <span class="about">Daily trivia where the rarer your answer, the more you score.</span>
       </a></li>
     </ul>
@@ -93,6 +95,8 @@
       metrocity: ['package.json', /"version":\s*"([^"]+)"/],
       'cat-cafe': ['index.html', /js\/main\.js\?v=([\w.]+)/],
       dnd: ['js/main.js', /const RELEASE = '([^']+)'/],
+      wizchess: ['js/main.js', /var VERSION = '([^']+)'/],
+      wingit: ['game.js', /var VERSION = '([^']+)'/],
     };
     for (const el of document.querySelectorAll('.ver')) {
       const [file, pattern] = versions[el.dataset.game];
