@@ -49,6 +49,7 @@
       <li><a href="/pathfinders/">
         <img src="icons/pathfinders.svg" width="64" height="64" alt="">
         <span class="name">Pathfinders</span>
+        <span class="ver" data-game="pathfinders"></span>
         <span class="about">Settle an island and build your town. Play solo or with friends.</span>
       </a></li>
       <li><a href="/metrocity/">
@@ -66,6 +67,7 @@
       <li><a href="/atu/">
         <img src="icons/atu.svg" width="64" height="64" alt="">
         <span class="name">Against The Undead</span>
+        <span class="ver" data-game="atu"></span>
         <span class="about">Hold the farmhouse against waves of zombies in a tower defense.</span>
       </a></li>
       <li><a href="/dnd/">
@@ -91,6 +93,8 @@
   <script>
     // Each number is read from the game itself, so it changes when the game is released.
     const versions = {
+      pathfinders: ['js/ui/menu.js', /const RELEASE = '([^']+)'/],
+      atu: ['src/config.js', /VERSION = '([^']+)'/],
       'deed-rush': ['package.json', /"version":\s*"([^"]+)"/],
       metrocity: ['package.json', /"version":\s*"([^"]+)"/],
       'cat-cafe': ['index.html', /js\/main\.js\?v=([\w.]+)/],
