@@ -43,6 +43,7 @@
       <li><a href="/deed-rush/">
         <img src="icons/deed-rush.svg" width="64" height="64" alt="">
         <span class="name">Deed Rush</span>
+        <span class="ver" data-game="deed-rush"></span>
         <span class="about">A fast property card game. Play against the computer or with friends.</span>
       </a></li>
       <li><a href="/pathfinders/">
@@ -88,6 +89,7 @@
   <script>
     // Each number is read from the game itself, so it changes when the game is released.
     const versions = {
+      'deed-rush': ['package.json', /"version":\s*"([^"]+)"/],
       metrocity: ['package.json', /"version":\s*"([^"]+)"/],
       'cat-cafe': ['index.html', /js\/main\.js\?v=([\w.]+)/],
       dnd: ['js/main.js', /const RELEASE = '([^']+)'/],
